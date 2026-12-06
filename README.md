@@ -11,10 +11,7 @@
     <a href="https://github.com/faizerumar"><img src="https://img.shields.io/badge/GitHub-faizerumar-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://www.linkedin.com/in/faizer-umar"><img src="https://img.shields.io/badge/LinkedIn-faizer--umar-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
-  <p>
-    <img src="https://img.shields.io/github/followers/faizerumar?style=social" alt="GitHub followers" />
-   
-  </p>
+
 
 </div>
 
