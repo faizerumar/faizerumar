@@ -13,7 +13,7 @@
 
   <p>
     <img src="https://img.shields.io/github/followers/faizerumar?style=social" alt="GitHub followers" />
-    <img src="https://img.shields.io/github/last-commit/faizerumar/faizerumar?style=flat-square" alt="Last commit" />
+   
   </p>
 
 </div>
